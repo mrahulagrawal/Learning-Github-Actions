@@ -6,7 +6,7 @@ jobs:
     name: JOB1
     runs-on: ubuntu-latest
     steps:
-      name: Running single command in Job1
-      run: echo "This is my first job in github workflow"
-      name: Checking hosted released on Github runner
-      run: cat /etc/os-release
+      - name: Running single command in Job1
+        run: echo "This is my first job in github workflow"
+      - name: Checking hosted released on Github runner
+        run: cat /etc/os-release
