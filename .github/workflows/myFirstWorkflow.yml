@@ -10,3 +10,16 @@ jobs:
         run: echo "This is my first job in github workflow"
       - name: Checking hosted released on Github runner
         run: cat /etc/os-release
+      - name: Calling Sleep
+        run: sleep 20
+  job2:
+    name: JOB2
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checking Host server name
+        run: hostname
+      - name: Running multiple commands
+        run: |
+          echo "My name is Rahul Agrawal"
+          echo "Current time is `date`"
+          sleep 20
